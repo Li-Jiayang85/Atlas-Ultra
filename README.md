@@ -4,7 +4,7 @@ Windows 系统精简、调优与汉化工具箱的一键部署安装包，基于
 
 ## 下载
 
-前往 [Releases](../../releases) 下载 `Atlas_0.6.2_极速部署器.exe`。
+前往 [Releases](../../releases) 下载 `Atlas-Ultra-0.6.2-Setup.exe`。
 
 - 文件大小：51,779,879 字节
 - SHA256：`0793FCC3A55D18F4CAF1A0136B53B23FC9B7599D32CBE89F1FEC476CFDAF4DC0`
