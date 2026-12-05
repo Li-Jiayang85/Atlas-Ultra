@@ -4,17 +4,18 @@ Windows 系统精简、调优与汉化工具箱的一键部署安装包，基于
 
 ## 下载
 
-前往 [最新 Release](../../releases/latest) 下载 `Atlas-Ultra-0.6.2-r2-Setup.exe`。
+前往 [最新 Release](../../releases/latest) 下载 `Atlas-Ultra-0.6.2-r3-Setup.exe`。
 
-- 文件大小：51,762,469 字节
-- SHA256：`931670D00BAA6B09288F6978642EE07768EC1E7BEA1E4CECDCA0D2F2B0D8A09E`
+- 文件大小：51,789,482 字节
+- SHA256：`08C45A938B7021E7524C35BD376A656A0277F485B74A2C0DCD89CBF2F7FE2E67`
 
-历史版本：[v0.6.2](../../releases/tag/v0.6.2)。
+历史版本：[v0.6.2-r2](../../releases/tag/v0.6.2-r2)、[v0.6.2](../../releases/tag/v0.6.2)。
 
 ## 说明
 
 - 单文件安装包，部署负载内嵌于 exe 尾部，无需联网下载组件。
-- 桌面仅保留“Atlas 系统调优工具箱”快捷方式；文件夹图标改为工具箱中的可选项（Interface → FolderIcon）。
+- 桌面仅保留“Atlas 系统调优工具箱”快捷方式。
+- 文件夹图标改为工具箱中的可选项（Interface → Folder Icon）：开启后使用奶蛙（Milk Frog）图标，默认关闭；旧版仍应用奶蛙图标时，升级会自动记录为已启用。
 - 安全中心卡片提供“修复安全中心”按钮：恢复托盘启动项、启动相关服务并重新注册安全中心应用；不会改动 Defender 移除状态。
 - 已修复升级时 Xbox Game Bar 重装可能长时间卡住的问题（5 分钟超时）。
 - 安装包未签名，运行前请核对 SHA256。
